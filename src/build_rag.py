@@ -8,7 +8,6 @@ def build_note_index():
     print("Loading NOTEEVENTS dataset...")
     csv_path = os.path.join(os.path.dirname(__file__), '../dataset/NOTEEVENTS_random.csv')
     
-    # Load a tiny subset of the dataset so it processes almost instantly
     df = pd.read_csv(csv_path, nrows=10)
     
     # Identify the text column
